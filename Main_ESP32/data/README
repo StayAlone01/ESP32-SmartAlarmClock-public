@@ -1,0 +1,11 @@
+# SPIFFS Directory
+
+This folder contains the SPIFFS (SPI Flash File System) for the project. Place all icons that will be used in the UI in this directory.
+
+- Store your icons in appropriate formats (e.g., .png, .jpg).
+- Ensure the file names are descriptive for easy identification.
+
+Example:
+```
+/d:/Desktop/FinalYearProject/Main_ESP32/data/somthing.jpg
+```
